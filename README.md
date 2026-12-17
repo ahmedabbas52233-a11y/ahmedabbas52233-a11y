@@ -116,6 +116,7 @@
 ## 💼 Currently
 
 - 🔭 Finishing **RoleRadius** (final-year project) and preparing a public demo
+- 🤝 **8 merged pull requests** to [Navin-xmr/navin-frontend](https://github.com/Navin-xmr/navin-frontend/pulls?q=is%3Apr+author%3Aahmedabbas52233-a11y+is%3Amerged) (React + TypeScript)
 - 🌱 Deepening **Kubernetes** and **Infrastructure as Code**
 - 🤝 Open to **Software Development internships** and **graduate trainee roles** — Lahore onsite or remote worldwide
 - 📫 **ahmedabbas52233@gmail.com**
