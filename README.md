@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0A0A0A&height=200&section=header&text=Ahmad%20Abbas%20Hussain&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20Cloud%20Architect&descSize=18&descAlignY=55" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0A0A0A&height=200&section=header&text=Ahmad%20Abbas%20Hussain&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Python%20%7C%20Django%20%7C%20React&descSize=18&descAlignY=55" />
 </div>
 
 <p align="center">
@@ -22,6 +22,8 @@
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" />
   </a>
 </p>
+
+<p align="center"><b>Open to junior / graduate software engineer roles from February 2027 · Lahore or remote</b></p>
 
 ---
 
@@ -55,7 +57,7 @@
         <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
       </p>
-      <p>Full-stack job portal with role-based JWT auth, resume parsing, recruiter dashboards, and Docker deployment.</p>
+      <p>AI job-matching portal (final-year project). Ranks candidates and jobs with TF-IDF cosine similarity and explains every match. Role-based JWT auth, recruiter pipeline, tests, CI and Docker.</p>
     </td>
     <td width="50%">
       <h3 align="center"><a href="https://github.com/ahmedabbas52233-a11y/TerraVision-AI">TerraVision</a></h3>
@@ -80,10 +82,31 @@
     <td width="50%">
       <h3 align="center"><a href="https://github.com/ahmedabbas52233-a11y/Documind-AI">Documind-AI</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/AI-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
+        <img src="https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
       </p>
       <p>Document intelligence platform. Upload PDFs/images for AI-powered summaries, sentiment analysis, and actionable recommendations.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center"><a href="https://github.com/ahmedabbas52233-a11y/NexMart">NexMart</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
+      </p>
+      <p>E-commerce platform with Prisma, NextAuth and a role-gated admin dashboard. 121 automated tests in CI. <a href="https://nex-mart-chi.vercel.app">Live demo</a></p>
+    </td>
+    <td width="50%">
+      <h3 align="center"><a href="https://github.com/ahmedabbas52233-a11y/iris-ecommerce">iris-ecommerce</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+      </p>
+      <p>Transactional checkout with row-locked stock and an order state machine. 25 tests, including a concurrent-checkout race test.</p>
     </td>
   </tr>
 </table>
@@ -92,7 +115,7 @@
 
 ## 💼 Currently
 
-- 🔭 Shipping **RoleRadius v2** with CI/CD pipelines and Azure deployment
+- 🔭 Finishing **RoleRadius** (final-year project) and preparing a public demo
 - 🌱 Deepening **Kubernetes** and **Infrastructure as Code**
 - 🤝 Open to **Software Development internships** and **graduate trainee roles** — Lahore onsite or remote worldwide
 - 📫 **ahmedabbas52233@gmail.com**
