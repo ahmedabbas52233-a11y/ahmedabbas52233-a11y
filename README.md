@@ -12,7 +12,7 @@
   <a href="https://github.com/ahmedabbas52233-a11y">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00F7FF" />
   </a>
-  <a href="https://www.linkedin.com/in/ahmad-abbas-h-7000151a3">
+  <a href="https://www.linkedin.com/in/ahmadabbashussain">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:Ahmedabbas52233@gmail.com">
