@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0A0A0A&height=200&section=header&text=Ahmad%20Abbas%20Hussain&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Python%20%7C%20Django%20%7C%20React&descSize=18&descAlignY=55" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0A0A0A&height=200&section=header&text=Ahmad%20Abbas%20Hussain&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Python%20%7C%20Django%20%7C%20React&descSize=18&descAlignY=55" />
 </div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=800&lines=Building+RoleRadius+%E2%80%94+React+%2B+Django+%2B+PostgreSQL;Shipping+TerraVision+%E2%80%94+ST-Transformer+%2B+Satellite+Data;Learning+Azure+DevOps+%2B+Kubernetes;Open+to+Internships+%26+Graduate+Roles" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=800&lines=Building+RoleRadius:+React+%2B+Django+%2B+PostgreSQL;TerraVision:+ST-Transformer+%2B+Satellite+Data;Open+to+Software+Developer+Roles" alt="Typing SVG" />
   </a>
 </p>
 
@@ -23,11 +23,11 @@
   </a>
 </p>
 
-<p align="center"><b>Open to junior / graduate software engineer roles from February 2027 · Lahore or remote</b></p>
+<p align="center"><b>Software Developer · Python, Django, React, TypeScript · Open to roles in Lahore or remote</b></p>
 
 ---
 
-## 🐍 Contribution Snake
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedabbas52233-a11y/ahmedabbas52233-a11y/output/github-contribution-grid-snake-dark.svg" />
@@ -37,7 +37,7 @@
 
 ---
 
-## 🛠️ Core Stack
+## Core Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,typescript,python,django,fastapi,postgres,docker,azure,git,github,linux,vscode&theme=dark" />
@@ -45,7 +45,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
@@ -84,9 +84,9 @@
       <p align="center">
         <img src="https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi" />
         <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
       </p>
-      <p>Document intelligence platform. Upload PDFs/images for AI-powered summaries, sentiment analysis, and actionable recommendations.</p>
+      <p>Upload a PDF or image and get a summary, sentiment and recommendations. Runs on a built-in Python NLP engine, so it costs nothing to host. <a href="https://documind-ai-ruby.vercel.app">Live demo</a></p>
     </td>
   </tr>
   <tr>
@@ -113,13 +113,12 @@
 
 ---
 
-## 💼 Currently
+## Currently
 
-- 🔭 Finishing **RoleRadius** (final-year project) and preparing a public demo
-- 🤝 **8 merged pull requests** to [Navin-xmr/navin-frontend](https://github.com/Navin-xmr/navin-frontend/pulls?q=is%3Apr+author%3Aahmedabbas52233-a11y+is%3Amerged) (React + TypeScript)
-- 🌱 Deepening **Kubernetes** and **Infrastructure as Code**
-- 🤝 Open to **Software Development internships** and **graduate trainee roles** — Lahore onsite or remote worldwide
-- 📫 **ahmedabbas52233@gmail.com**
+- Finishing **RoleRadius**, my final-year project, and preparing a public demo
+- Open-source contributor to [Navin-xmr/navin-frontend](https://github.com/Navin-xmr/navin-frontend/pulls?q=is%3Apr+author%3Aahmedabbas52233-a11y+is%3Amerged) (React + TypeScript)
+- Open to **software developer roles** in Lahore or remote
+- **ahmedabbas52233@gmail.com**
 
 ---
 
