@@ -49,73 +49,47 @@
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/ahmedabbas52233-a11y/RoleRadius-Job-Portal">RoleRadius</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
       </p>
-      <p>AI job-matching portal (final-year project). Ranks candidates and jobs with TF-IDF cosine similarity and explains every match. Role-based JWT auth, recruiter pipeline, tests, CI and Docker.</p>
+      <p>Job portal built as my final-year project. Every match score explains itself instead of showing a bare percentage.</p>
+      <ul>
+        <li>Matching combines TF-IDF text similarity with skills, location, experience, job type and salary fit</li>
+        <li>Candidate side: browse, apply, track applications, AI-ranked matches</li>
+        <li>Recruiter side: post jobs, run applicants through interview rounds, work as a team</li>
+        <li>Role-based JWT auth in httpOnly cookies, rate limiting, CI with tests and a security scan</li>
+      </ul>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/ahmedabbas52233-a11y/TerraVision-AI">TerraVision</a></h3>
       <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi" />
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-      </p>
-      <p>Satellite crop yield intelligence using ST-Transformers, Sentinel-2 NDVI, and ERA5 climate data with MC Dropout confidence scoring.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center"><a href="https://github.com/ahmedabbas52233-a11y/Tally-Spend">Tally-Spend</a></h3>
-      <p align="center">
         <img src="https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" />
-      </p>
-      <p>Personal finance analytics dashboard. Upload bank statements to detect anomalies, track recurring payments, and visualize spending.</p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><a href="https://github.com/ahmedabbas52233-a11y/Documind-AI">Documind-AI</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
       </p>
-      <p>Upload a PDF or image and get a summary, sentiment and recommendations. Runs on a built-in Python NLP engine, so it costs nothing to host. <a href="https://documind-ai-ruby.vercel.app">Live demo</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center"><a href="https://github.com/ahmedabbas52233-a11y/NexMart">NexMart</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
-      </p>
-      <p>E-commerce platform with Prisma, NextAuth and a role-gated admin dashboard. 121 automated tests in CI. <a href="https://nex-mart-chi.vercel.app">Live demo</a></p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><a href="https://github.com/ahmedabbas52233-a11y/iris-ecommerce">iris-ecommerce</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-      </p>
-      <p>Transactional checkout with row-locked stock and an order state machine. 25 tests, including a concurrent-checkout race test.</p>
+      <p>Crop yield forecasting from satellite and climate data, trained on real reported harvests.</p>
+      <ul>
+        <li>208,378 wheat and maize harvests from 43 countries (CY-Bench)</li>
+        <li>Spatio-temporal transformer over 6 months of NDVI, temperature and soil moisture</li>
+        <li>R² 0.67 on unseen years, 0.80 on unseen regions, compared honestly against simple baselines</li>
+        <li>Calibrated ranges that held the real yield 91% of the time, served through a FastAPI backend</li>
+      </ul>
     </td>
   </tr>
 </table>
+
+<p align="center">More projects are pinned below: NexMart, Secure Cave, Documind, Tally Spend, SubscriptionGhost and iris-ecommerce.</p>
 
 ---
 
 ## Currently
 
-- Finishing **RoleRadius**, my final-year project, and preparing a public demo
+- Finishing **RoleRadius**, my final-year project
 - Open-source contributor to [Navin-xmr/navin-frontend](https://github.com/Navin-xmr/navin-frontend/pulls?q=is%3Apr+author%3Aahmedabbas52233-a11y+is%3Amerged) (React + TypeScript)
 - Open to **software developer roles** in Lahore or remote
 - **ahmedabbas52233@gmail.com**
