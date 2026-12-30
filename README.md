@@ -76,7 +76,7 @@
       <ul>
         <li>208,378 wheat and maize harvests from 43 countries (CY-Bench)</li>
         <li>Spatio-temporal transformer over 6 months of NDVI, temperature and soil moisture</li>
-        <li>R² 0.67 on unseen years, 0.80 on unseen regions, compared honestly against simple baselines</li>
+        <li>R² 0.67 on unseen years, 0.80 on unseen regions, checked against simple baselines</li>
         <li>Calibrated ranges that held the real yield 91% of the time, served through a FastAPI backend</li>
       </ul>
     </td>
